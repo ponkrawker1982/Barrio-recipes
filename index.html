@@ -100,7 +100,7 @@ R.forEach(r=>{
   r.hay = norm(['en','es'].flatMap(k=>{const v=r.v[k]; return [v.title,v.caption,v.note,...v.lines];}).join(' \n '));
 });
 const UI={
-  en:{sub:'Recipe Book',ph:'Search drinks ph:'Search drinks, syrups, ingredients…' syrups…',n:(a,b)=>`${a} of ${b} recipes`,all:n=>`${n} recipes`,none:q=>`No recipes match “${q}”.`,back:'← All recipes',batch:'Batch / Prep',foot:'Recipes copied from the Barrio Digital Recipe Book.'},
+  en:{sub:'Recipe Book',ph:'Search drinks & syrups…',n:(a,b)=>`${a} of ${b} recipes`,all:n=>`${n} recipes`,none:q=>`No recipes match “${q}”.`,back:'← All recipes',batch:'Batch / Prep',foot:'Recipes copied from the Barrio Digital Recipe Book.'},
   es:{sub:'Recetario',ph:'Busca bebidas o jarabes…',n:(a,b)=>`${a} de ${b} recetas`,all:n=>`${n} recetas`,none:q=>`Ninguna receta coincide con “${q}”.`,back:'← Recetas',batch:'Batch / Prep',foot:'Recetas copiadas del Barrio Digital Recipe Book. Traducción al español; el inglés es la versión oficial.'}
 };
 let lang='en'; try{ if(localStorage.getItem('barrio-lang')==='es') lang='es'; }catch(e){}
